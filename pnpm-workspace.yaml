@@ -1,0 +1,9 @@
+# pnpm workspace 설정
+# 이 파일은 monorepo의 패키지들이 어디에 있는지 정의합니다
+
+packages:
+  # apps 폴더의 모든 서브 디렉토리를 패키지로 인식
+  - 'apps/*'
+
+  # packages 폴더의 모든 서브 디렉토리를 패키지로 인식
+  - 'packages/*'

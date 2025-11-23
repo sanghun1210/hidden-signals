@@ -1,0 +1,38 @@
+{
+  "compilerOptions": {
+    /* 언어 및 환경 */
+    "target": "ES2022",                    // 컴파일 결과물이 ES2022 문법 사용
+    "lib": ["ES2022"],                     // 사용 가능한 내장 API (Promise, Map 등)
+    "module": "Node16",                    // Node.js 16+ 모듈 시스템 (ESM + CommonJS)
+    "moduleResolution": "Node16",          // Node.js 방식으로 모듈 찾기
+
+    /* 타입 체크 엄격도 */
+    "strict": true,                        // 모든 엄격한 타입 체크 활성화
+    "noImplicitAny": true,                 // 타입 명시 없으면 에러
+    "strictNullChecks": true,              // null/undefined 체크 강제
+    "strictFunctionTypes": true,           // 함수 타입 엄격 체크
+    "noUnusedLocals": true,                // 사용 안 하는 변수 경고
+    "noUnusedParameters": true,            // 사용 안 하는 파라미터 경고
+    "noImplicitReturns": true,             // 함수가 값을 항상 리턴하는지 체크
+
+    /* 출력 설정 */
+    "declaration": true,                   // .d.ts 타입 정의 파일 생성
+    "declarationMap": true,                // 소스맵 생성 (디버깅용)
+    "sourceMap": true,                     // .js.map 파일 생성
+
+    /* 모듈 해석 */
+    "esModuleInterop": true,               // CommonJS/ESM 호환성
+    "allowSyntheticDefaultImports": true,  // default export 없어도 import 가능
+    "resolveJsonModule": true,             // JSON 파일 import 가능
+    "forceConsistentCasingInFileNames": true, // 파일명 대소문자 일치 강제
+
+    /* 기타 */
+    "skipLibCheck": true                   // node_modules 타입 체크 건너뛰기 (속도 향상)
+  },
+  "exclude": [
+    "node_modules",
+    "dist",
+    "**/dist",
+    "**/node_modules"
+  ]
+}
